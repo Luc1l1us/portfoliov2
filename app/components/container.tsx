@@ -3,20 +3,20 @@ export default function Container({ containername, children, className = "" }) {
     <div
       className={
         containername === "projects"
-          ? "flex flex-col"
+          ? "flex flex-col dark:text-white"
           : containername === "section"
-            ? "flex flex-col navigation gap-4 mt-3 bg-silver-base rounded-md w-full h-full"
-            : "flex"
+            ? "flex flex-col navigation gap-4 mt-3 bg-silver-base rounded-md w-full h-full dark:bg-black-100 dark:border dark:border-white dark:text-white"
+            : "flex dark:text-white"
       }
     >
       <section
         id={containername}
         className={
           ["", "github"].includes(containername)
-            ? `${containername}-container bg-silver-base rounded-md`
+            ? `${containername}-container bg-silver-base rounded-md dark:bg-black-100 dark:border dark:border-white dark:text-white`
             : containername === "section"
               ? `${containername}-container`
-              : `${containername}-container bg-silver-base rounded-md mt-3`
+              : `${containername}-container bg-silver-base rounded-md mt-3 dark:bg-black-100 dark:border dark:border-white`
         }
       >
         <div className={`${containername}-title ml-6 mt-6`}>
