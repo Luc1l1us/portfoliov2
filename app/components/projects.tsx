@@ -12,7 +12,7 @@ export default function Projects({
     <div className="flex m-5 md-5">
       <div className="first-project-logo">
         <Image
-          className="mr-15 rounded-lg drop-shadow-lg "
+          className="mr-15 rounded-lg drop-shadow-lg dark:drop-shadow-white/30"
           src={imgsource}
           width={40}
           height={40}

@@ -49,14 +49,14 @@ export default function Taskbar() {
         <span>o</span>
       </div>
 
-      <div className="flex flex-col items-start window-column hover:bg-silver-200 bg-silver-base p-3 rounded-md dark:bg-black-100 dark:border dark:border-white">
+      <div className="flex flex-col items-start window-column hover:bg-silver-200 bg-silver-base p-3 rounded-md dark:bg-black-100 dark:border dark:border-white dark:hover:bg-[#4c4c4c]">
         <Link
           target="_blank"
           rel="noopener noreferrer"
           href="/My_Resume.pdf"
           className="group relative flex items-center justify-center p-2 rounded-md transition-all duration-200 hover:bg-gray-100/75"
         >
-          <span className="opacity-0 group-hover:opacity-100 absolute left-0 top-1/2 -translate-y-1/2 w-1 h-6 bg-black transition-all duration-200 group-hover:h-8" />
+          <span className="opacity-0 group-hover:opacity-100 absolute left-0 top-1/2 -translate-y-1/2 w-1 h-6 bg-black dark:bg-white transition-all duration-200 group-hover:h-8" />
           <button className="flex w-6 h-6">
             <span className="absolute bottom-full mb-3 opacity-0 group-hover:opacity-100 pointer-events-none transition-opacity duration-200 bg-gray-900 text-white text-xs px-2 py-1 rounded-md whitespace-nowrap">
               Resume
@@ -78,7 +78,7 @@ export default function Taskbar() {
           href="https://github.com/Luc1l1us"
           className="group relative flex items-center justify-center p-2 rounded-md transition-all duration-200 hover:bg-gray-100/75"
         >
-          <span className="opacity-0 group-hover:opacity-100 absolute left-0 top-1/2 -translate-y-1/2 w-1 h-6 bg-black transition-all duration-200 group-hover:h-8" />
+          <span className="opacity-0 group-hover:opacity-100 absolute left-0 top-1/2 -translate-y-1/2 w-1 h-6 bg-black dark:bg-white transition-all duration-200 group-hover:h-8" />
           <button className="flex w-6 h-6">
             <span className="absolute bottom-full mb-3 opacity-0 group-hover:opacity-100 pointer-events-none transition-opacity duration-200 bg-gray-900 text-white text-xs px-2 py-1 rounded-md whitespace-nowrap">
               GitHub
@@ -101,7 +101,7 @@ export default function Taskbar() {
           className="group relative flex items-center justify-center p-2 rounded-md transition-all duration-200 hover:bg-gray-100/75"
         >
           <button className="flex w-6 h-6">
-            <span className="opacity-0 group-hover:opacity-100 absolute left-0 top-1/2 -translate-y-1/2 w-1 h-6 bg-black transition-all duration-200 group-hover:h-8" />
+            <span className="opacity-0 group-hover:opacity-100 absolute left-0 top-1/2 -translate-y-1/2 w-1 h-6 bg-black dark:bg-white transition-all duration-200 group-hover:h-8" />
             <span className="absolute bottom-full mb-3 opacity-0 group-hover:opacity-100 pointer-events-none transition-opacity duration-200 bg-gray-900 text-white text-xs px-2 py-1 rounded-md whitespace-nowrap">
               LinkedIn
             </span>
@@ -122,7 +122,7 @@ export default function Taskbar() {
           className="group relative flex items-center justify-center p-2 rounded-md transition-all duration-200 hover:bg-gray-100/75"
         >
           <button className="flex w-6 h-6 mt-auto">
-            <span className="opacity-0 group-hover:opacity-100 absolute left-0 top-1/2 -translate-y-1/2 w-1 h-6 bg-black transition-all duration-200 group-hover:h-8" />
+            <span className="opacity-0 group-hover:opacity-100 absolute left-0 top-1/2 -translate-y-1/2 w-1 h-6 bg-black dark:bg-white transition-all duration-200 group-hover:h-8" />
             <span className="absolute bottom-full mb-3 opacity-0 group-hover:opacity-100 pointer-events-none transition-opacity duration-200 bg-gray-900 text-white text-xs px-2 py-1 rounded-md whitespace-nowrap">
               Email
             </span>
