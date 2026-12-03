@@ -21,7 +21,7 @@ const skills = [
       "Next.js",
       "Express.js",
       "Laravel",
-      "discord.py",
+      "Discord.py",
     ],
   },
   {
