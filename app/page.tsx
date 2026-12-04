@@ -5,6 +5,8 @@ import Experience from "./components/experience";
 import experience from "./data/experience";
 import Sections from "./components/sections";
 import sections from "./data/section";
+import Skills from "./components/skills";
+import skills from "./data/skills";
 import ProfileImage from "../assets/drawingpfp.png";
 import Taskbar from "./components/taskbar";
 import Container from "./components/container";
@@ -34,6 +36,18 @@ export default async function Home() {
         >
           {sections.map((section) => (
             <Sections key={section.sectionname} {...section} />
+          ))}
+        </Container>
+        <Container
+          containername="skills"
+          className="flex flex-col navigation gap-4 mt-3 bg-silver-base rounded-md w-full h-full"
+        >
+          {skills.map((skill) => (
+            <Skills
+              key={skill.name}
+              skillsecname={skill.name}
+              techbadges={skill.techbadges}
+            />
           ))}
         </Container>
       </div>
