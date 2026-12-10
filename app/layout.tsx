@@ -3,6 +3,7 @@ import { Geist, Geist_Mono, Ubuntu_Mono, Doto } from "next/font/google";
 import "./globals.css";
 import { config } from "@fortawesome/fontawesome-svg-core";
 import "@fortawesome/fontawesome-svg-core/styles.css";
+import BlackBG from "../assets/BlackBG.png";
 config.autoAddCss = false;
 
 const doto = Doto({
@@ -36,11 +37,16 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" className="scroll-smooth dark dark:bg-black">
+    <html
+      lang="en"
+      className="scroll-smooth dark min-h-full dark:bg-[url(/BlackBG.png)] bg-auto"
+    >
       <body
-        className={`${geistSans.variable} ${geistMono.variable} ${ubuntuMono.variable} ${doto.variable} antialiased bg-white dark:bg-black text-[var(--foreground)] overflow-hidden`}
+        className={`${geistSans.variable} ${geistMono.variable} ${ubuntuMono.variable} ${doto.variable} relative min-h-screen w-full antialiased bg-white dark:bg-transparent text-[var(--foreground)] overflow-hidden`}
       >
-        {children}
+        <div className="absolute inset-0 z-0 h-full w-full dark:block animate-dot-drift bg-[linear-gradient(to_right,#73737320_1px,transparent_1px),linear-gradient(to_bottom,#73737320_1px,transparent_1px)] bg-[size:20px_20px]" />
+
+        <div className="relative z-10 min-h-screen">{children}</div>
       </body>
     </html>
   );
