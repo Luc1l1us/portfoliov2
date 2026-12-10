@@ -16,7 +16,7 @@ import { getCachedLatestDevelopmentActivity } from "./components/github/getLates
 export default async function Home() {
   const latestDevelopment = await getCachedLatestDevelopmentActivity();
   return (
-    <div className="h-[100vh] sm:h-[100vh] md:h-[85vh] lg:h-[80vh] flex flex-row justify-items-start md:m-20 rounded-lg shadow-[0_0_20px_rgba(0,0,0,0.15)] text-silver-700 gap-3 dark:bg-black">
+    <div className="h-[100vh] sm:h-[100vh] md:h-[85vh] lg:h-[80vh] flex flex-row justify-items-start md:m-20 rounded-lg shadow-[0_0_20px_rgba(0,0,0,0.15)] text-silver-700 gap-3 dark:bg-black dark:opacity-75 bg-blend-overlay">
       <Taskbar />
       <div className="flex flex-col items-center first-column basis-1/3 font-ubuntu rounded-md bg-silver-100 dark:bg-black">
         <div className="profile-container flex items-center bg-silver-base rounded-md w-full dark:bg-black-100 dark:border dark:border-white dark:text-white">

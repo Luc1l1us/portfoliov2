@@ -24,6 +24,16 @@
   --color-black-100: #262626;
   --color-black-200: #4c4c4c;
   --animate-hover-move: hover-move 0.2s ease-in-out forwards;
+  --animate-dot-drift: dot-drift 0.5s linear infinite;
+}
+
+@keyframes dot-drift {
+  0% {
+    background-position: 0 0;
+  }
+  100% {
+    background-position: 32px 32px;
+  }
 }
 
 @keyframes hover-move {
