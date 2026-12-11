@@ -1,3 +1,4 @@
+"use cache";
 import { cacheLife } from "next/cache";
 import { GITHUB_USERNAME, GITHUB_TOKEN } from "../../constants/github";
 import { ContributionEntry, DevelopmentActivity } from "./types";
@@ -61,8 +62,7 @@ export const getLatestDevelopmentActivity = async (): Promise<DevelopmentActivit
 }
 
 export const getCachedLatestDevelopmentActivity = async () => {
-  'use cache';
+  "use cache";
   cacheLife('alwaysCheck15m')
-
   return getLatestDevelopmentActivity();
 }

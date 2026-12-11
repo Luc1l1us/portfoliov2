@@ -3,7 +3,7 @@
 import { useState, useEffect } from "react";
 
 export default function LiveClock() {
-  const [time, setTime] = useState(new Date());
+  const [time, setTime] = useState<Date | null>(null);
 
   useEffect(() => {
     const timer = setInterval(() => {
@@ -13,6 +13,17 @@ export default function LiveClock() {
       clearInterval(timer);
     };
   }, []);
+
+  if (!time) {
+    return (
+      <div>
+        <span className="font-ubuntu relative h-8 w-12 flex items-center justify-center rotate-90 text-xs">
+          ENG
+        </span>
+        <div className="relative h-18 w-12 flex items-center justify-center" />
+      </div>
+    );
+  }
   const currentTime = time.toLocaleTimeString("en-US", {
     timeStyle: "medium",
   });
