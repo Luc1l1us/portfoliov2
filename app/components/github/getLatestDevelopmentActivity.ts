@@ -62,7 +62,6 @@ export const getLatestDevelopmentActivity = async (): Promise<DevelopmentActivit
 }
 
 export const getCachedLatestDevelopmentActivity = async () => {
-  "use cache";
   cacheLife('alwaysCheck15m')
   return getLatestDevelopmentActivity();
 }
