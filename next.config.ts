@@ -6,7 +6,7 @@ const nextConfig: NextConfig = {
   cacheComponents: true,
   cacheLife: {
     alwaysCheck15m: {
-      stale: 0,
+      stale: 60,
       revalidate: 900,
       expire: 86400,
     }

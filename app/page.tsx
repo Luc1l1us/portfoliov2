@@ -1,3 +1,4 @@
+"use cache";
 import Image from "next/image";
 import Projects from "./components/projects";
 import projects from "./data/projects";
@@ -14,7 +15,8 @@ import VerticalCalender from "./components/github";
 import { getCachedLatestDevelopmentActivity } from "./components/github/getLatestDevelopmentActivity";
 
 export default async function Home() {
-  const latestDevelopment = await getCachedLatestDevelopmentActivity();
+  const latestDevelopment =
+    (await getCachedLatestDevelopmentActivity()) ?? undefined;
   return (
     <div className="h-[100vh] sm:h-[100vh] md:h-[85vh] lg:h-[80vh] flex flex-row justify-items-start md:m-20 rounded-lg shadow-[0_0_20px_rgba(0,0,0,0.15)] text-silver-700 gap-3 dark:bg-black dark:opacity-75 bg-blend-overlay">
       <Taskbar />
