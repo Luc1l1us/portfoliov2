@@ -11,11 +11,8 @@ const nextConfig: NextConfig = {
       expire: 86400,
     }
   },
-  experimental: {
-    useCache: true,
-  },
   allowedDevOrigins: ["192.168.68.113"],
-  basePath: isProd ? '/portfolio' : '',
+  basePath: isProd ? '/portfoliov2' : '',
   output: 'export',
   images: {
     unoptimized: true,
