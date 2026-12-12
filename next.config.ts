@@ -12,8 +12,8 @@ const nextConfig: NextConfig = {
     }
   },
   allowedDevOrigins: ["192.168.68.113"],
-  basePath: isProd ? '/portfoliov2' : '',
-  output: 'export',
+/*   basePath: isProd ? '/portfoliov2' : '',
+  output: 'export', */
   images: {
     unoptimized: true,
   }
