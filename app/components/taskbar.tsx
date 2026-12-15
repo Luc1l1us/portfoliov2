@@ -11,7 +11,7 @@ import LiveClock from "./liveclock";
 export default function Taskbar() {
   const { isDark, toggleDarkMode } = useDarkMode();
   return (
-    <div className="flex flex-col gap-2 bg-silver-100 dark:bg-black dark:text-white">
+    <div className="taskbar flex flex-col gap-2 bg-silver-100 dark:bg-black dark:text-white">
       <div className="flex flex-col items-start window-column hover:bg-silver-200 bg-silver-base dark:bg-black-100 dark:border dark:border-white dark:hover:bg-[#4c4c4c] p-2 rounded-md">
         {/* dark mode button here*/}
         <button

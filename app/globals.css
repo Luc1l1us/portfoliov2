@@ -69,7 +69,8 @@
   height: 80vh;
 }
 
-.first-column {
+.first-column,
+.taskbar {
   scrollbar-width: none;
   overflow: scroll;
 }
