@@ -19,10 +19,11 @@ export default async function Home() {
     (await getCachedLatestDevelopmentActivity()) ?? undefined;
   return (
     <div className="h-[100vh] sm:h-[100vh] md:h-[85vh] lg:h-[80vh] flex flex-row justify-items-start md:m-20 rounded-lg shadow-[0_0_20px_rgba(0,0,0,0.15)] text-silver-700 gap-3 dark:bg-black dark:opacity-75 bg-blend-overlay">
+      {/* Taskbar */}
       <Taskbar />
       <div className="flex flex-col items-center first-column basis-1/3 font-ubuntu rounded-md bg-silver-100 dark:bg-black">
         <div className="profile-container flex items-center bg-silver-base rounded-md w-full dark:bg-black-100 dark:border dark:border-white dark:text-white">
-          <div className="profile-image flex-none ">
+          <div className="profile-image hidden sm:block">
             <Image src={ProfileImage} alt="Profile Image"></Image>
           </div>
           <div className="profile-text-container flex grow flex-col place-content-start ml-5">
@@ -104,10 +105,20 @@ export default async function Home() {
           <p>💼 LinkedIn: linkedin.com/in/edz-navarra</p>
           <p>💻 GitHub: github.com/Luc1l1us</p>
         </Container>
+
+        <Container containername="github" className="hidden">
+          <p className="mt-6">
+            Showing <strong>{latestDevelopment.totalContribution}</strong>{" "}
+            contributions in the last year.
+          </p>
+          <div className=" third-column w-full min-w-0">
+            <VerticalCalender data={latestDevelopment.contributions} />
+          </div>
+        </Container>
       </div>
 
       {/* Third column here */}
-      <div className="flex flex-col basis-1/3 font-ubuntu min-w-0 min-h-0 bg-silver-base rounded-md w-full dark:bg-black-100 dark:border dark:border-white dark:text-white">
+      <div className="hidden lg:flex third-column flex flex-col basis-1/3 font-ubuntu min-w-0 min-h-0 bg-silver-base rounded-md w-full dark:bg-black-100 dark:border dark:border-white dark:text-white">
         <div className="flex flex-col flex-1 min-w-0 min-h-0 mt-6 mx-6">
           <p>gitHub</p>
 
