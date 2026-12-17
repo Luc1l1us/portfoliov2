@@ -12,7 +12,7 @@ export default function Taskbar() {
   const { isDark, toggleDarkMode } = useDarkMode();
   return (
     <div className="taskbar flex flex-col gap-2 bg-silver-100 dark:bg-black dark:text-white">
-      <div className="flex flex-col items-start window-column hover:bg-silver-200 bg-silver-base dark:bg-black-100 dark:border dark:border-white dark:hover:bg-[#4c4c4c] p-2 rounded-md">
+      <div className="flex flex-col items-center justify-center  window-column hover:bg-silver-200 bg-silver-base dark:bg-black-100 dark:border dark:border-white dark:hover:bg-[#4c4c4c] rounded-md p-4">
         {/* dark mode button here*/}
         <button
           className="dark-light-button group relative flex items-center justify-center p-2 rounded-md transition-all duration-200 hover:bg-gray-100/75"
@@ -49,7 +49,7 @@ export default function Taskbar() {
         <span>o</span>
       </div>
 
-      <div className="flex flex-col items-start window-column hover:bg-silver-200 bg-silver-base p-3 rounded-md dark:bg-black-100 dark:border dark:border-white dark:hover:bg-[#4c4c4c]">
+      <div className="flex flex-col items-center justify-center  window-column hover:bg-silver-200 bg-silver-base rounded-md dark:bg-black-100 dark:border dark:border-white dark:hover:bg-[#4c4c4c]">
         <Link
           target="_blank"
           rel="noopener noreferrer"
