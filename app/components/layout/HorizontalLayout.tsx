@@ -18,7 +18,7 @@ export default function HorizontalLayout({
 }) {
   return (
     <div className={className}>
-      <Taskbar />
+      <Taskbar layout={"horizontal"} />
       <div className="flex flex-col items-center first-column basis-1/3 font-ubuntu rounded-md bg-silver-100 dark:bg-black">
         <div className="profile-container flex items-center bg-silver-base rounded-md w-full dark:bg-black-100 dark:border dark:border-white dark:text-white">
           <div className="profile-image hidden sm:block">
