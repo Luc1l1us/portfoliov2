@@ -1,9 +1,9 @@
-import Taskbar from "../taskbar";
+import XBar from "../taskbar/xbar";
 
 export default function VerticalLayout({ latestDevelopment, className = "" }) {
   return (
     <div className={className}>
-      <Taskbar layout={"vertical"} />
+      <XBar />
     </div>
   );
 }
